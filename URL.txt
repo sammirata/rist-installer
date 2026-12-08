@@ -14,4 +14,4 @@ BRANCH=master
 # CI always clones fresh, and that path checks out whatever ref this names,
 # so git describe --tags yields the release version exactly.
 URL=https://code.videolan.org/rist/librist.git
-BRANCH=v0.2.20
+BRANCH=v0.2.21-rc3
